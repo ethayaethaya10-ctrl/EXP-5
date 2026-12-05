@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |ETHAYA E | **Reg. No.:** |26018330 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 05-12-2026| **Batch / Section:** | 260DJ102|
 
 ---
 
@@ -61,13 +61,15 @@ In a Zener voltage regulator, the Zener diode is connected in reverse bias in pa
 
 ### A. Line regulation
 
-*[ Insert the line regulation circuit diagram here ]*
+<img width="1077" height="608" alt="line regulation" src="https://github.com/user-attachments/assets/9096b60f-7b81-4ee0-a2f9-d12c529740fe" />
+
+
 
 **Figure 1:** Zener voltage regulator – line regulation
 
 ### B. Load regulation
 
-*[ Insert the load regulation circuit diagram here ]*
+<img width="1080" height="697" alt="load regulation" src="https://github.com/user-attachments/assets/c19a2b85-095a-471a-8279-d7d6a02c66f9" />
 
 **Figure 2:** Zener voltage regulator – load regulation
 
@@ -77,13 +79,13 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 
 ### A. Line regulation – simulation
 
-*[ Paste the Proteus line regulation simulation screenshot here ]*
+<img width="960" height="347" alt="Screenshot 2026-12-05 221226" src="https://github.com/user-attachments/assets/3ecb49f7-c6ed-48ee-905d-7b7c7fe057e0" />
 
 **Figure 3:** Proteus simulation – line regulation
 
 ### B. Load regulation – simulation
 
-*[ Paste the Proteus load regulation simulation screenshot here ]*
+<img width="977" height="442" alt="Screenshot 2026-12-05 222322" src="https://github.com/user-attachments/assets/73df7df8-f3c4-4fb9-ab2b-9219accbd26c" />
 
 **Figure 4:** Proteus simulation – load regulation
 
@@ -93,27 +95,27 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 
 | S. No. | Input voltage Vin (V) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| 1 |12 |5.14 |
+| 2 |13 |5.16 |
+| 3 | 14| 5.17|
+| 4 | 15| 5.17|
+| 5 | 16| 5.18|
+| 6 |17 | 5.19|
+| 7 |- |- |
+| 8 | -| -|
 
 ### B. Load regulation (Vin = ________ V, constant; VNL = ________ V)
 
 | S. No. | Load resistance RL (Ω) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| 1 |100 |5.19 |
+| 2 | 200| 5.20|
+| 3 | 300| 5.20|
+| 4 | 400| 5.20|
+| 5 | 500| 5.20|
+| 6 | 600| 5.21|
+| 7 | -| -|
+| 8 | -|- |
 
 ## FORMULAE
 
